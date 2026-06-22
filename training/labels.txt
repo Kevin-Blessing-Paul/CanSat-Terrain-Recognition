@@ -1,0 +1,6 @@
+Grassland
+Bare_Soil
+Rocky
+Water
+Vegetation
+Urban

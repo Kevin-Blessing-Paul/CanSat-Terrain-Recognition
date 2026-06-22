@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+cansat_ml/
+
+# Datasets
+training_data/
+dataset/
+dataset_new/
+Testing_data/
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# TensorBoard
+logs/
+
+# Large model checkpoints
+*.h5
+
+# Temporary files
+*.tmp
+*.bak
